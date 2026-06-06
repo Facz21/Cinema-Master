@@ -1,0 +1,155 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "password123",
+      "role": "admin",
+      "fullName": "Administrador del Sistema"
+    },
+    {
+      "id": "2",
+      "username": "jdoe",
+      "password": "password123",
+      "role": "user",
+      "fullName": "John Doe"
+    },
+    {
+      "id": "3",
+      "username": "asmith",
+      "password": "password123",
+      "role": "user",
+      "fullName": "Alice Smith"
+    }
+  ],
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "genre": "Ciencia Ficción",
+      "duration": "148 min",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg"
+    },
+    {
+      "id": "2",
+      "title": "The Dark Knight",
+      "genre": "Acción",
+      "duration": "152 min",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Interstellar",
+      "genre": "Drama/Sci-Fi",
+      "duration": "169 min",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjdkOTU3MDktN2IxOS00OGEyLWFmMjktY2FiMmZkNWIyODZiXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg"
+    },
+    {
+      "title": "Bob Esponja: La Pelicula",
+      "genre": "Animación / Comedia",
+      "duration": "87 min",
+      "poster": "https://decine21.com/img/upload/obras/bob-esponja-la-pelicula-435/src/bob-esponja-la-pelicula-435-c.jpg",
+      "id": "4"
+    },
+    {
+      "title": "Avatar: Fuego y Ceniza",
+      "genre": "Fantástico | Ciencia ficción | Aventuras | Acción",
+      "duration": "3h 35 min",
+      "poster": "https://decine21.com/img/upload/obras/avatar-fire-and-ash-48970/src/avatar-fire-and-ash-48970-c.jpg",
+      "id": "5"
+    },
+    {
+      "title": "Los Pitufos",
+      "genre": "Animación | Fantástico | Aventuras | Cómic",
+      "duration": "01h 32 min",
+      "poster": "https://decine21.com/img/upload/obras/pitufos-49754/src/pitufos-49754-c.jpg",
+      "id": "6"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "1",
+      "name": "Sala IMAX",
+      "capacity": 50,
+      "type": "IMAX",
+      "status": "Active"
+    },
+    {
+      "id": "2",
+      "name": "Sala 3D Pro",
+      "capacity": 30,
+      "type": "3D",
+      "status": "Active"
+    },
+    {
+      "id": "3",
+      "name": "Sala Tradicional 1",
+      "capacity": 40,
+      "type": "2D",
+      "status": "Active"
+    }
+  ],
+  "screenings": [
+    {
+      "movieId": 2,
+      "roomId": 2,
+      "date": "2026-06-14",
+      "time": "05:00",
+      "totalCapacity": 30,
+      "availableSeats": 30,
+      "status": "Active",
+      "id": 2
+    },
+    {
+      "movieId": 3,
+      "roomId": 1,
+      "date": "2026-06-05",
+      "time": "20:10",
+      "totalCapacity": 50,
+      "availableSeats": 50,
+      "status": "Active",
+      "id": 3
+    },
+    {
+      "movieId": 4,
+      "roomId": 1,
+      "date": "2026-06-05",
+      "time": "20:40",
+      "totalCapacity": 50,
+      "availableSeats": 50,
+      "status": "Active",
+      "id": 4
+    },
+    {
+      "movieId": 1,
+      "roomId": 2,
+      "date": "2026-06-07",
+      "time": "15:15",
+      "totalCapacity": 30,
+      "availableSeats": 30,
+      "status": "Active",
+      "id": 5
+    },
+    {
+      "movieId": 5,
+      "roomId": 2,
+      "date": "2026-06-08",
+      "time": "17:05",
+      "totalCapacity": 30,
+      "availableSeats": 30,
+      "status": "Active",
+      "id": 6
+    },
+    {
+      "movieId": 6,
+      "roomId": 3,
+      "date": "2026-06-06",
+      "time": "14:05",
+      "totalCapacity": 40,
+      "availableSeats": 40,
+      "status": "Active",
+      "id": 7
+    }
+  ],
+  "reservations": []
+}
